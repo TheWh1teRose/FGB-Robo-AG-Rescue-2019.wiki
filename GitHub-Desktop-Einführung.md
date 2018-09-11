@@ -6,7 +6,7 @@ Dann File, Clone Repository, URL, und dann URL: https://github.com/TheWh1teRose/
 ## Neue Branch erstellen
 Wenn du eine neue Branch erstellen willst, weil du z.B. mit der Entwicklung eines neuen Features beginst. Klickst du oben auf "Current Branch". Dann auf "New Branch", und dann kannst du ein aussagekräftigen Titel vergeben.
 ## Änderungen Commiten
-Wenn du Änderungen vorgenommen hast und diese Commiten willst, schreibe unten Rechts bei Summary kurz was du geändert hast und wenn du willst bei Description noch etwas ausführlicher was du geändert hast. Klicke dann auch "Commit to ...".
+Wenn du Änderungen vorgenommen hast und diese Commiten willst, schreibe unten Rechts bei Summary kurz was du geändert hast und wenn du willst bei Description noch etwas ausführlicher was du geändert hast. Klicke dann auf "Commit to ...".
 ## Push die Änderungen
 Bei dem Commit werden die Änderungen nur auf deinen PC gespeichert. Um die Änderungen auch auf GitHub zu bringen klickst du oben den dritten großen Button, "Push to Origin". Du solltets auch ab und zu wenn möglich auf "Fetch origin" klicken
 ## Branchen zusammen führen
