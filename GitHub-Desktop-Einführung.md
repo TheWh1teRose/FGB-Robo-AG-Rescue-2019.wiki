@@ -8,7 +8,7 @@ Wenn du eine neue Branch erstellen willst, weil du z.B. mit der Entwicklung eine
 ## Änderungen Commiten
 Wenn du Änderungen vorgenommen hast und diese Commiten willst, schreibe unten Rechts bei Summary kurz was du geändert hast und wenn du willst bei Description noch etwas ausführlicher was du geändert hast. Klicke dann auf "Commit to ...".
 ## Push die Änderungen
-Bei dem Commit werden die Änderungen nur auf deinen PC gespeichert. Um die Änderungen auch auf GitHub zu bringen klickst du oben den dritten großen Button, "Push to Origin". Du solltets auch ab und zu wenn möglich auf "Fetch origin" klicken
+Bei dem Commit werden die Änderungen nur auf deinen PC gespeichert. Um die Änderungen auch auf GitHub zu bringen klickst du oben den dritten großen Button, "Push to Origin". Du solltets auch ab und zu wenn möglich auf "Fetch origin" (bzw. wenn möglich auf Pull Origin) klicken
 ## Branchen zusammen führen
 Wenn du mit der Entwicklung eines Features fertig bist, musst du es in die Master-Branch packen. Dafür klickst du unter den Tab "Branch" auf "create pull request". Dann gelangst du auf die GitHub Webseite. Dort kannst du die Pull Request bearbeiten. Wenn du ordentlich beschrieben hast was du geändert hast kannst du auf "Create pull request" klicken. Danach müsstest du eine Timeline mit deiner Request sehen. Klick dort auf "Merge pull request" und dann auf "confirm merge". Fertig.
 ## Wie umgehen mit Kolflikten
