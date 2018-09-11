@@ -1,3 +1,6 @@
 Welcome to the FGB-Robo-AG-Rescue-2019 wiki!
 
 Hier steht alles Wissenswertes.
+
+Basics zu GitHub und wie wir es verwenden:
+[GitHub Basics](https://github.com/TheWh1teRose/FGB-Robo-AG-Rescue-2019/wiki/Benutzung-von-Github)
