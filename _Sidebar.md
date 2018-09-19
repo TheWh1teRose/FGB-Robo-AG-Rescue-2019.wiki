@@ -1,4 +1,6 @@
 [**Home**](https://github.com/TheWh1teRose/FGB-Robo-AG-Rescue-2019/wiki)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**GitHub:**<br>
+**GitHub:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**Benutzung von GitHub**](https://github.com/TheWh1teRose/FGB-Robo-AG-Rescue-2019/wiki/Benutzung-von-Github)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**GitHub Desktop**](https://github.com/TheWh1teRose/FGB-Robo-AG-Rescue-2019/wiki/GitHub-Desktop-Einf%C3%BChrung)<br>
+**How-To's**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**How to Programmieren**](https://github.com/TheWh1teRose/FGB-Robo-AG-Rescue-2019/wiki/Wie-wir-Programmieren:)<br>
