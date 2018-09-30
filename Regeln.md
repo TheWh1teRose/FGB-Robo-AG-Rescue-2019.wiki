@@ -1,4 +1,4 @@
 **Regeln**
 
- [PDF](https://docs.google.com/viewer?a=v&pid=sites&srcid=cm9ib2N1cGF0aG9tZS5vcmd8cm9ib2N1cC1ob21lfGd4OjYwZDY3YTU4NmNiY2VhNzc)
+ [PDF](https://www.robocupgermanopen.de/sites/default/files/rescue_maze_rules_final_2018.pdf)
 
